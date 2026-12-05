@@ -1,0 +1,4 @@
+applicant_id,predicted_pd,reasons,impact_pts_raw_score
+243541,0.2881944444444444,"['Low external credit scores', 'High debt or overdue amounts at other lenders', 'Previous applications refused or cut']","[21.360379577032518, 10.731750624165603, 9.239135607716195]"
+400840,0.20419985517740769,"['Late or short payments on past loans', 'Low external credit scores', 'Previous applications refused or cut']","[9.91199425961412, 7.020297961990929, 6.967029481902806]"
+386689,0.18580496249278713,"['High debt or overdue amounts at other lenders', 'Low external credit scores', 'Loan exceeds price of goods financed']","[11.787426616372567, 10.064911668810183, 2.195770718926199]"

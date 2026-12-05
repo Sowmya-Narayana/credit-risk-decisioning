@@ -1,0 +1,461 @@
+{
+  "exposure": [
+    {
+      "tier": "High",
+      "applicants": 6171,
+      "approved": 5214,
+      "exposure_approved": 3262599715.5,
+      "avg_pd": 0.0934,
+      "share_of_approved_exposure": 0.0986
+    },
+    {
+      "tier": "Low",
+      "applicants": 26135,
+      "approved": 24388,
+      "exposure_approved": 14402965054.5,
+      "avg_pd": 0.0614,
+      "share_of_approved_exposure": 0.4351
+    },
+    {
+      "tier": "Medium",
+      "applicants": 29197,
+      "approved": 24624,
+      "exposure_approved": 15437615355.0,
+      "avg_pd": 0.0934,
+      "share_of_approved_exposure": 0.4663
+    }
+  ],
+  "model_response": {
+    "pd_change_by_income_cut": [
+      {
+        "income_cut": 0.1,
+        "avg_pd_change_rel": 0.008385153016610136
+      },
+      {
+        "income_cut": 0.2,
+        "avg_pd_change_rel": 0.018166114448804116
+      },
+      {
+        "income_cut": 0.4,
+        "avg_pd_change_rel": 0.04398564635646807
+      },
+      {
+        "income_cut": 0.6,
+        "avg_pd_change_rel": 0.07343367777445442
+      }
+    ],
+    "data_default_rate_lowest_affordability_decile": 0.07576966023289201,
+    "data_default_rate_highest_affordability_decile": 0.07888744307091737,
+    "data_default_rate_max_decile": 0.08943089430894309
+  },
+  "scenarios": [
+    {
+      "scenario": "Base",
+      "tier": "All",
+      "exposure": 33103180125.0,
+      "avg_pd": 0.05267,
+      "ecl": 871750775.45256,
+      "ecl_coverage": 0.02633,
+      "capital": 1880633568.71739,
+      "capital_pct": 0.05681,
+      "expected_profit": 2891410653.43882,
+      "raroc": 1.53747,
+      "ecl_change_pct": 0.0,
+      "capital_change_pct": 0.0,
+      "profit_change_pct": 0.0
+    },
+    {
+      "scenario": "Base",
+      "tier": "High",
+      "exposure": 3262599715.5,
+      "avg_pd": 0.05839,
+      "ecl": 95250342.79501,
+      "ecl_coverage": 0.02919,
+      "capital": 190122271.66053,
+      "capital_pct": 0.05827,
+      "expected_profit": 273401540.79419,
+      "raroc": 1.43803,
+      "ecl_change_pct": 0.0,
+      "capital_change_pct": 0.0,
+      "profit_change_pct": 0.0
+    },
+    {
+      "scenario": "Base",
+      "tier": "Medium",
+      "exposure": 15437615355.0,
+      "avg_pd": 0.05721,
+      "ecl": 441555981.98913,
+      "ecl_coverage": 0.0286,
+      "capital": 896661954.12219,
+      "capital_pct": 0.05808,
+      "expected_profit": 1304984424.93348,
+      "raroc": 1.45538,
+      "ecl_change_pct": 0.0,
+      "capital_change_pct": 0.0,
+      "profit_change_pct": 0.0
+    },
+    {
+      "scenario": "Base",
+      "tier": "Low",
+      "exposure": 14402965054.5,
+      "avg_pd": 0.04651,
+      "ecl": 334944450.66842,
+      "ecl_coverage": 0.02326,
+      "capital": 793849342.93467,
+      "capital_pct": 0.05512,
+      "expected_profit": 1313024687.71116,
+      "raroc": 1.654,
+      "ecl_change_pct": 0.0,
+      "capital_change_pct": 0.0,
+      "profit_change_pct": 0.0
+    },
+    {
+      "scenario": "Orderly",
+      "tier": "All",
+      "exposure": 33103180125.0,
+      "avg_pd": 0.054,
+      "ecl": 893797466.18113,
+      "ecl_coverage": 0.027,
+      "capital": 1901929879.14202,
+      "capital_pct": 0.05745,
+      "expected_profit": 2864072756.9354,
+      "raroc": 1.50588,
+      "ecl_change_pct": 2.52901,
+      "capital_change_pct": 1.1324,
+      "profit_change_pct": -0.94549
+    },
+    {
+      "scenario": "Orderly",
+      "tier": "High",
+      "exposure": 3262599715.5,
+      "avg_pd": 0.06448,
+      "ecl": 105185659.75835,
+      "ecl_coverage": 0.03224,
+      "capital": 198760658.55157,
+      "capital_pct": 0.06092,
+      "expected_profit": 261081747.75964,
+      "raroc": 1.31355,
+      "ecl_change_pct": 10.43074,
+      "capital_change_pct": 4.5436,
+      "profit_change_pct": -4.50612
+    },
+    {
+      "scenario": "Orderly",
+      "tier": "Medium",
+      "exposure": 15437615355.0,
+      "avg_pd": 0.05877,
+      "ecl": 453667355.75436,
+      "ecl_coverage": 0.02939,
+      "capital": 909319877.65578,
+      "capital_pct": 0.0589,
+      "expected_profit": 1289966321.4646,
+      "raroc": 1.41861,
+      "ecl_change_pct": 2.74289,
+      "capital_change_pct": 1.41167,
+      "profit_change_pct": -1.15083
+    },
+    {
+      "scenario": "Orderly",
+      "tier": "Low",
+      "exposure": 14402965054.5,
+      "avg_pd": 0.04651,
+      "ecl": 334944450.66842,
+      "ecl_coverage": 0.02326,
+      "capital": 793849342.93467,
+      "capital_pct": 0.05512,
+      "expected_profit": 1313024687.71116,
+      "raroc": 1.654,
+      "ecl_change_pct": 0.0,
+      "capital_change_pct": 0.0,
+      "profit_change_pct": 0.0
+    },
+    {
+      "scenario": "Disorderly",
+      "tier": "All",
+      "exposure": 33103180125.0,
+      "avg_pd": 0.06833,
+      "ecl": 1130908617.66234,
+      "ecl_coverage": 0.03416,
+      "capital": 2022655509.04513,
+      "capital_pct": 0.0611,
+      "expected_profit": 2570054929.09869,
+      "raroc": 1.27063,
+      "ecl_change_pct": 29.72843,
+      "capital_change_pct": 7.55181,
+      "profit_change_pct": -11.11415
+    },
+    {
+      "scenario": "Disorderly",
+      "tier": "High",
+      "exposure": 3262599715.5,
+      "avg_pd": 0.09708,
+      "ecl": 158367889.32802,
+      "ecl_coverage": 0.04854,
+      "capital": 220595281.2287,
+      "capital_pct": 0.06761,
+      "expected_profit": 195135783.09326,
+      "raroc": 0.88459,
+      "ecl_change_pct": 66.2649,
+      "capital_change_pct": 16.02811,
+      "profit_change_pct": -28.62667
+    },
+    {
+      "scenario": "Disorderly",
+      "tier": "Medium",
+      "exposure": 15437615355.0,
+      "avg_pd": 0.07466,
+      "ecl": 576290891.75103,
+      "ecl_coverage": 0.03733,
+      "capital": 975332225.64423,
+      "capital_pct": 0.06318,
+      "expected_profit": 1137913136.82872,
+      "raroc": 1.16669,
+      "ecl_change_pct": 30.51366,
+      "capital_change_pct": 8.77368,
+      "profit_change_pct": -12.80255
+    },
+    {
+      "scenario": "Disorderly",
+      "tier": "Low",
+      "exposure": 14402965054.5,
+      "avg_pd": 0.05502,
+      "ecl": 396249836.58329,
+      "ecl_coverage": 0.02751,
+      "capital": 826728002.17221,
+      "capital_pct": 0.0574,
+      "expected_profit": 1237006009.17672,
+      "raroc": 1.49627,
+      "ecl_change_pct": 18.30315,
+      "capital_change_pct": 4.14167,
+      "profit_change_pct": -5.78958
+    },
+    {
+      "scenario": "Hot house",
+      "tier": "All",
+      "exposure": 33103180125.0,
+      "avg_pd": 0.06003,
+      "ecl": 993544672.39834,
+      "ecl_coverage": 0.03001,
+      "capital": 1942671944.52349,
+      "capital_pct": 0.05869,
+      "expected_profit": 2740386221.22606,
+      "raroc": 1.41063,
+      "ecl_change_pct": 13.97118,
+      "capital_change_pct": 3.2988,
+      "profit_change_pct": -5.22321
+    },
+    {
+      "scenario": "Hot house",
+      "tier": "High",
+      "exposure": 3262599715.5,
+      "avg_pd": 0.06678,
+      "ecl": 108938961.40229,
+      "ecl_coverage": 0.03339,
+      "capital": 196779424.88613,
+      "capital_pct": 0.06031,
+      "expected_profit": 256427653.72116,
+      "raroc": 1.30312,
+      "ecl_change_pct": 14.3712,
+      "capital_change_pct": 3.50151,
+      "profit_change_pct": -6.20841
+    },
+    {
+      "scenario": "Hot house",
+      "tier": "Medium",
+      "exposure": 15437615355.0,
+      "avg_pd": 0.06512,
+      "ecl": 502671390.22127,
+      "ecl_coverage": 0.03256,
+      "capital": 926552205.37162,
+      "capital_pct": 0.06002,
+      "expected_profit": 1229201318.72562,
+      "raroc": 1.32664,
+      "ecl_change_pct": 13.84092,
+      "capital_change_pct": 3.3335,
+      "profit_change_pct": -5.8072
+    },
+    {
+      "scenario": "Hot house",
+      "tier": "Low",
+      "exposure": 14402965054.5,
+      "avg_pd": 0.05304,
+      "ecl": 381934320.77478,
+      "ecl_coverage": 0.02652,
+      "capital": 819340314.26574,
+      "capital_pct": 0.05689,
+      "expected_profit": 1254757248.77928,
+      "raroc": 1.53142,
+      "ecl_change_pct": 14.02915,
+      "capital_change_pct": 3.21106,
+      "profit_change_pct": -4.43765
+    }
+  ],
+  "decisions": {
+    "by_tier": [
+      {
+        "tier": "High",
+        "approval_base": 0.8449,
+        "approval_disorderly_cutoff": 0.7188,
+        "margin_needed": 0.1468,
+        "margin_add_on_pts": 2.6782
+      },
+      {
+        "tier": "Medium",
+        "approval_base": 0.8434,
+        "approval_disorderly_cutoff": 0.819,
+        "margin_needed": 0.1319,
+        "margin_add_on_pts": 1.1948
+      },
+      {
+        "tier": "Low",
+        "approval_base": 0.9332,
+        "approval_disorderly_cutoff": 0.9299,
+        "margin_needed": 0.1258,
+        "margin_add_on_pts": 0.58
+      },
+      {
+        "tier": "All",
+        "approval_base": 0.8817,
+        "approval_disorderly_cutoff": 0.8561,
+        "margin_needed": 0.1307,
+        "margin_add_on_pts": 1.0735
+      }
+    ],
+    "realised_profit_base_policy": 2890759534.6499996,
+    "realised_profit_if_stressed_cutoff": 2867891470.83,
+    "cost_of_caution_pct": 0.7910745790472129,
+    "disorderly_profit_base_policy": 2570054929.098695,
+    "disorderly_profit_stressed_cutoff": 2565138153.9626026,
+    "disorderly_gain_from_caution_pct": -0.1913101187224986
+  },
+  "sensitivity_income_cut": [
+    {
+      "high_job_loss": 0.0,
+      "pd_jobloss": 0.2,
+      "ecl_change_pct": 21.527,
+      "high_tier_ecl_change_pct": 19.673
+    },
+    {
+      "high_job_loss": 0.0,
+      "pd_jobloss": 0.35,
+      "ecl_change_pct": 24.638,
+      "high_tier_ecl_change_pct": 19.673
+    },
+    {
+      "high_job_loss": 0.0,
+      "pd_jobloss": 0.5,
+      "ecl_change_pct": 27.745,
+      "high_tier_ecl_change_pct": 19.673
+    },
+    {
+      "high_job_loss": 0.04,
+      "pd_jobloss": 0.2,
+      "ecl_change_pct": 22.767,
+      "high_tier_ecl_change_pct": 31.02
+    },
+    {
+      "high_job_loss": 0.04,
+      "pd_jobloss": 0.35,
+      "ecl_change_pct": 27.189,
+      "high_tier_ecl_change_pct": 43.024
+    },
+    {
+      "high_job_loss": 0.04,
+      "pd_jobloss": 0.5,
+      "ecl_change_pct": 31.605,
+      "high_tier_ecl_change_pct": 55.001
+    },
+    {
+      "high_job_loss": 0.08,
+      "pd_jobloss": 0.2,
+      "ecl_change_pct": 24.004,
+      "high_tier_ecl_change_pct": 42.339
+    },
+    {
+      "high_job_loss": 0.08,
+      "pd_jobloss": 0.35,
+      "ecl_change_pct": 29.728,
+      "high_tier_ecl_change_pct": 66.265
+    },
+    {
+      "high_job_loss": 0.08,
+      "pd_jobloss": 0.5,
+      "ecl_change_pct": 35.438,
+      "high_tier_ecl_change_pct": 90.081
+    },
+    {
+      "high_job_loss": 0.12,
+      "pd_jobloss": 0.2,
+      "ecl_change_pct": 25.237,
+      "high_tier_ecl_change_pct": 53.631
+    },
+    {
+      "high_job_loss": 0.12,
+      "pd_jobloss": 0.35,
+      "ecl_change_pct": 32.256,
+      "high_tier_ecl_change_pct": 89.397
+    },
+    {
+      "high_job_loss": 0.12,
+      "pd_jobloss": 0.5,
+      "ecl_change_pct": 39.244,
+      "high_tier_ecl_change_pct": 124.915
+    },
+    {
+      "high_job_loss": 0.16,
+      "pd_jobloss": 0.2,
+      "ecl_change_pct": 26.468,
+      "high_tier_ecl_change_pct": 64.895
+    },
+    {
+      "high_job_loss": 0.16,
+      "pd_jobloss": 0.35,
+      "ecl_change_pct": 34.772,
+      "high_tier_ecl_change_pct": 112.421
+    },
+    {
+      "high_job_loss": 0.16,
+      "pd_jobloss": 0.5,
+      "ecl_change_pct": 43.024,
+      "high_tier_ecl_change_pct": 159.508
+    },
+    {
+      "high_job_loss": 0.2,
+      "pd_jobloss": 0.2,
+      "ecl_change_pct": 27.696,
+      "high_tier_ecl_change_pct": 76.132
+    },
+    {
+      "high_job_loss": 0.2,
+      "pd_jobloss": 0.35,
+      "ecl_change_pct": 37.276,
+      "high_tier_ecl_change_pct": 135.338
+    },
+    {
+      "high_job_loss": 0.2,
+      "pd_jobloss": 0.5,
+      "ecl_change_pct": 46.777,
+      "high_tier_ecl_change_pct": 193.861
+    }
+  ],
+  "mapping_robustness": [
+    {
+      "industry_mapping": "all_high",
+      "high_tier_share_of_exposure": 0.0986,
+      "ecl_change_pct": 29.7284,
+      "capital_change_pct": 7.5518
+    },
+    {
+      "industry_mapping": "half_high",
+      "high_tier_share_of_exposure": 0.0712,
+      "ecl_change_pct": 28.6056,
+      "capital_change_pct": 7.3378
+    },
+    {
+      "industry_mapping": "all_medium",
+      "high_tier_share_of_exposure": 0.0524,
+      "ecl_change_pct": 27.8584,
+      "capital_change_pct": 7.2019
+    }
+  ]
+}

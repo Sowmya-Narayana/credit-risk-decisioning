@@ -1,0 +1,437 @@
+{
+  "reasons": {
+    "n_declined": 7277,
+    "primary_reason_share": {
+      "Low external credit scores": 0.873,
+      "Late or short payments on past loans": 0.0477,
+      "High debt or overdue amounts at other lenders": 0.0447,
+      "Previous applications refused or cut": 0.0201,
+      "Short time in current job": 0.0065,
+      "Long repayment term / large instalment": 0.0049,
+      "Loan exceeds price of goods financed": 0.0027,
+      "Recent change of ID, phone or address": 0.0004
+    },
+    "in_top3_share": {
+      "Low external credit scores": 0.9586,
+      "High debt or overdue amounts at other lenders": 0.7533,
+      "Late or short payments on past loans": 0.4007,
+      "Previous applications refused or cut": 0.3947,
+      "Loan exceeds price of goods financed": 0.2721,
+      "Short time in current job": 0.1223,
+      "Long repayment term / large instalment": 0.0569,
+      "Recent change of ID, phone or address": 0.0258,
+      "Loan large relative to income": 0.0133,
+      "Many recent credit enquiries": 0.0015,
+      "Education level": 0.0001
+    },
+    "age_in_top3_share": 0.002061288992716779,
+    "flip_if_primary_fixed": 0.9421464889377491
+  },
+  "reason_examples": [
+    {
+      "applicant_id": 243541,
+      "predicted_pd": 0.2881944444444444,
+      "reasons": [
+        "Low external credit scores",
+        "High debt or overdue amounts at other lenders",
+        "Previous applications refused or cut"
+      ],
+      "impact_pts_raw_score": [
+        21.360379577032518,
+        10.731750624165603,
+        9.239135607716195
+      ]
+    },
+    {
+      "applicant_id": 400840,
+      "predicted_pd": 0.20419985517740769,
+      "reasons": [
+        "Late or short payments on past loans",
+        "Low external credit scores",
+        "Previous applications refused or cut"
+      ],
+      "impact_pts_raw_score": [
+        9.91199425961412,
+        7.020297961990929,
+        6.967029481902806
+      ]
+    },
+    {
+      "applicant_id": 386689,
+      "predicted_pd": 0.18580496249278713,
+      "reasons": [
+        "High debt or overdue amounts at other lenders",
+        "Low external credit scores",
+        "Loan exceeds price of goods financed"
+      ],
+      "impact_pts_raw_score": [
+        11.787426616372567,
+        10.064911668810183,
+        2.195770718926199
+      ]
+    }
+  ],
+  "pricing": {
+    "uniform_profit": 2023987457.4071767,
+    "optimal_profit": 2291685764.811156,
+    "uplift_pct": 13.22628292108654,
+    "uniform_volume": 23172226087.499996,
+    "optimal_volume": 20691067790.36242,
+    "volume_change_pct": -10.707466290759227,
+    "bands": [
+      {
+        "band": 1,
+        "pd_range": "0.0%-1.3%",
+        "avg_pd": 0.008,
+        "applicants": 7520,
+        "k": 30.0,
+        "uniform_margin": 0.12,
+        "uniform_takeup": 0.7,
+        "uniform_share_approved": 1.0,
+        "uniform_profit": 389356472.2535,
+        "optimal_margin": 0.1175,
+        "optimal_takeup": 0.7155,
+        "optimal_profit": 389403557.4949,
+        "uniform_volume": 3384709965.0,
+        "optimal_volume": 3459705849.913
+      },
+      {
+        "band": 2,
+        "pd_range": "1.3%-2.5%",
+        "avg_pd": 0.0229,
+        "applicants": 5523,
+        "k": 27.7778,
+        "uniform_margin": 0.12,
+        "uniform_takeup": 0.7,
+        "uniform_share_approved": 1.0,
+        "uniform_profit": 266985602.4019,
+        "optimal_margin": 0.1225,
+        "optimal_takeup": 0.6852,
+        "optimal_profit": 267379637.9143,
+        "uniform_volume": 2522587967.55,
+        "optimal_volume": 2469315564.3338
+      },
+      {
+        "band": 3,
+        "pd_range": "2.5%-2.6%",
+        "avg_pd": 0.0257,
+        "applicants": 6101,
+        "k": 25.5556,
+        "uniform_margin": 0.12,
+        "uniform_takeup": 0.7,
+        "uniform_share_approved": 1.0,
+        "uniform_profit": 282146549.107,
+        "optimal_margin": 0.1275,
+        "optimal_takeup": 0.6583,
+        "optimal_profit": 283959930.7809,
+        "uniform_volume": 2711086619.85,
+        "optimal_volume": 2549499331.2527
+      },
+      {
+        "band": 4,
+        "pd_range": "3.0%-3.8%",
+        "avg_pd": 0.0333,
+        "applicants": 7929,
+        "k": 23.3333,
+        "uniform_margin": 0.12,
+        "uniform_takeup": 0.7,
+        "uniform_share_approved": 1.0,
+        "uniform_profit": 340698284.0578,
+        "optimal_margin": 0.1325,
+        "optimal_takeup": 0.6354,
+        "optimal_profit": 346882614.9342,
+        "uniform_volume": 3428119166.85,
+        "optimal_volume": 3111953929.6083
+      },
+      {
+        "band": 5,
+        "pd_range": "4.0%-4.2%",
+        "avg_pd": 0.0413,
+        "applicants": 3701,
+        "k": 21.1111,
+        "uniform_margin": 0.12,
+        "uniform_takeup": 0.7,
+        "uniform_share_approved": 1.0,
+        "uniform_profit": 150566374.7311,
+        "optimal_margin": 0.14,
+        "optimal_takeup": 0.6047,
+        "optimal_profit": 156492596.0335,
+        "uniform_volume": 1595454525.0,
+        "optimal_volume": 1378238326.5973
+      },
+      {
+        "band": 6,
+        "pd_range": "4.4%-6.8%",
+        "avg_pd": 0.0626,
+        "applicants": 7692,
+        "k": 18.8889,
+        "uniform_margin": 0.12,
+        "uniform_takeup": 0.7,
+        "uniform_share_approved": 1.0,
+        "uniform_profit": 262060524.6322,
+        "optimal_margin": 0.1525,
+        "optimal_takeup": 0.5581,
+        "optimal_profit": 287310196.5354,
+        "uniform_volume": 3226674061.8,
+        "optimal_volume": 2572529324.2121
+      },
+      {
+        "band": 7,
+        "pd_range": "6.8%-8.2%",
+        "avg_pd": 0.0779,
+        "applicants": 5107,
+        "k": 16.6667,
+        "uniform_margin": 0.12,
+        "uniform_takeup": 0.7,
+        "uniform_share_approved": 1.0,
+        "uniform_profit": 150934706.6691,
+        "optimal_margin": 0.1675,
+        "optimal_takeup": 0.5139,
+        "optimal_profit": 178484248.2911,
+        "uniform_volume": 2104579877.4,
+        "optimal_volume": 1545074949.8947
+      },
+      {
+        "band": 8,
+        "pd_range": "8.2%-13.4%",
+        "avg_pd": 0.1203,
+        "applicants": 9460,
+        "k": 14.4444,
+        "uniform_margin": 0.12,
+        "uniform_takeup": 0.7,
+        "uniform_share_approved": 1.0,
+        "uniform_profit": 169599086.8411,
+        "optimal_margin": 0.1925,
+        "optimal_takeup": 0.4502,
+        "optimal_profit": 261764536.3084,
+        "uniform_volume": 3721555703.25,
+        "optimal_volume": 2393410755.458
+      },
+      {
+        "band": 9,
+        "pd_range": "14.7%-18.6%",
+        "avg_pd": 0.1732,
+        "applicants": 3096,
+        "k": 12.2222,
+        "uniform_margin": 0.12,
+        "uniform_takeup": 0.7,
+        "uniform_share_approved": 0.3853,
+        "uniform_profit": 11639856.7134,
+        "optimal_margin": 0.235,
+        "optimal_takeup": 0.364,
+        "optimal_profit": 67156515.8252,
+        "uniform_volume": 477458200.8,
+        "optimal_volume": 621832387.2798
+      },
+      {
+        "band": 10,
+        "pd_range": "20.4%-79.9%",
+        "avg_pd": 0.2964,
+        "applicants": 5374,
+        "k": 10.0,
+        "uniform_margin": 0.12,
+        "uniform_takeup": 0.0,
+        "uniform_share_approved": 0.0,
+        "uniform_profit": 0.0,
+        "optimal_margin": 0.335,
+        "optimal_takeup": 0.2137,
+        "optimal_profit": 52851930.6934,
+        "uniform_volume": 0.0,
+        "optimal_volume": 589507371.8126
+      }
+    ],
+    "sensitivity": [
+      {
+        "scenario": "Half as price-sensitive",
+        "uplift_pct": 47.30342933962106
+      },
+      {
+        "scenario": "Base case",
+        "uplift_pct": 13.22628292108654
+      },
+      {
+        "scenario": "Twice as price-sensitive",
+        "uplift_pct": 5.493759374918494
+      }
+    ]
+  },
+  "ecl": {
+    "exposure": 33103180125.0,
+    "ecl12": 871764749.5174363,
+    "ecl12_coverage": 0.02633477346362463,
+    "ecl_lifetime": 1731592085.8654664,
+    "lifetime_coverage": 0.052308934649989806,
+    "capital": 1880633568.7173872,
+    "capital_pct": 0.056811265915116885,
+    "rwa_density": 0.710140823938961,
+    "raroc_total": 1.5374570430380763,
+    "hurdle": 0.15,
+    "ecl12_severe": 2526974459.16422,
+    "ecl12_severe_increase_pct": 189.86885057729413,
+    "by_grade": [
+      {
+        "grade": "A (<1%)",
+        "loans": 6110,
+        "exposure": 3905026672.5,
+        "avg_pd": 0.0067,
+        "ecl12": 13146425.6117,
+        "ecl_life": 27827592.3602,
+        "capital": 124705822.0712,
+        "profit": 452301632.9415,
+        "ecl12_coverage": 0.0034,
+        "lifetime_coverage": 0.0071,
+        "capital_pct": 0.0319,
+        "raroc": 3.6269,
+        "meets_hurdle": true
+      },
+      {
+        "grade": "B (1-2.5%)",
+        "loans": 6934,
+        "exposure": 4535139573.0,
+        "avg_pd": 0.0209,
+        "ecl12": 47404811.0441,
+        "ecl_life": 101745116.934,
+        "capital": 232269088.3282,
+        "profit": 485434783.0653,
+        "ecl12_coverage": 0.0105,
+        "lifetime_coverage": 0.0224,
+        "capital_pct": 0.0512,
+        "raroc": 2.09,
+        "meets_hurdle": true
+      },
+      {
+        "grade": "C (2.5-5%)",
+        "loans": 18626,
+        "exposure": 11599950649.5,
+        "avg_pd": 0.0331,
+        "ecl12": 191543912.6201,
+        "ecl_life": 403556912.9755,
+        "capital": 651867968.1916,
+        "profit": 1154479626.2911,
+        "ecl12_coverage": 0.0165,
+        "lifetime_coverage": 0.0348,
+        "capital_pct": 0.0562,
+        "raroc": 1.771,
+        "meets_hurdle": true
+      },
+      {
+        "grade": "D (5-10%)",
+        "loans": 13598,
+        "exposure": 8032206897.0,
+        "avg_pd": 0.0729,
+        "ecl12": 292304645.6676,
+        "ecl_life": 587719220.6162,
+        "capital": 498976258.7984,
+        "profit": 601407067.0122,
+        "ecl12_coverage": 0.0364,
+        "lifetime_coverage": 0.0732,
+        "capital_pct": 0.0621,
+        "raroc": 1.2053,
+        "meets_hurdle": true
+      },
+      {
+        "grade": "E (10-17.5%)",
+        "loans": 8958,
+        "exposure": 5030856333.0,
+        "avg_pd": 0.1303,
+        "ecl12": 327364954.574,
+        "ecl_life": 610743242.9796,
+        "capital": 372814431.3279,
+        "profit": 197770216.2882,
+        "ecl12_coverage": 0.0651,
+        "lifetime_coverage": 0.1214,
+        "capital_pct": 0.0741,
+        "raroc": 0.5305,
+        "meets_hurdle": true
+      }
+    ]
+  },
+  "monitoring": {
+    "n_new": 48744,
+    "score_psi_new": 0.0007413823103795748,
+    "score_psi_shock": 0.06587742538712965,
+    "approval_train": 0.8775053385797752,
+    "approval_new": 0.8855038568849499,
+    "approval_shock": 0.8513047759724274,
+    "avg_pd_train": 0.08097088829210075,
+    "avg_pd_new": 0.0781496777750333,
+    "avg_pd_shock": 0.09254456679326412,
+    "features_psi_over_010": 4,
+    "features_psi_over_025": 3,
+    "top_drift": {
+      "CREDIT_TERM_MONTHS": 1.1657,
+      "AMT_REQ_CREDIT_BUREAU_MON": 0.4257,
+      "AMT_REQ_CREDIT_BUREAU_QRT": 0.2811,
+      "CREDIT_TO_INCOME": 0.1126,
+      "EXT_SOURCE_1": 0.0848,
+      "AMT_GOODS_PRICE": 0.0818,
+      "AMT_CREDIT": 0.0795,
+      "DAYS_ID_PUBLISH": 0.0681
+    },
+    "ext_mean_psi_shock": 0.3508235825713381
+  },
+  "reject_inference": {
+    "reject_share": 0.3,
+    "test_and_learn_loans": 5535,
+    "test_and_learn_profit_on_experiment": 78976409.67,
+    "actual_default_accepted_train": 0.048322158043885594,
+    "actual_default_rejected_train": 0.1563448475213181,
+    "results": [
+      {
+        "model": "Oracle (all outcomes known)",
+        "auc_all_applicants": 0.77454,
+        "auc_rejected_type": 0.71296,
+        "predicted_default_rejected_type": 0.15576,
+        "actual_default_rejected_type": 0.15947,
+        "approval_rate": 0.9063,
+        "profit": 2896013711.88,
+        "underestimate_pts": 0.37173,
+        "profit_gap_closed_pct": 100.0
+      },
+      {
+        "model": "Approved-only (typical bank)",
+        "auc_all_applicants": 0.75487,
+        "auc_rejected_type": 0.67843,
+        "predicted_default_rejected_type": 0.11355,
+        "actual_default_rejected_type": 0.15947,
+        "approval_rate": 0.94392,
+        "profit": 2821962108.78,
+        "underestimate_pts": 4.59273,
+        "profit_gap_closed_pct": 0.0
+      },
+      {
+        "model": "Fuzzy augmentation",
+        "auc_all_applicants": 0.76153,
+        "auc_rejected_type": 0.68691,
+        "predicted_default_rejected_type": 0.11356,
+        "actual_default_rejected_type": 0.15947,
+        "approval_rate": 0.95182,
+        "profit": 2816123566.68,
+        "underestimate_pts": 4.59099,
+        "profit_gap_closed_pct": -7.88442
+      },
+      {
+        "model": "Parcelling (2x inflation)",
+        "auc_all_applicants": 0.7644,
+        "auc_rejected_type": 0.68876,
+        "predicted_default_rejected_type": 0.21595,
+        "actual_default_rejected_type": 0.15947,
+        "approval_rate": 0.84698,
+        "profit": 2826685200.42,
+        "underestimate_pts": -5.64744,
+        "profit_gap_closed_pct": 6.37811
+      },
+      {
+        "model": "Test-and-learn (10% of rejects)",
+        "auc_all_applicants": 0.7685,
+        "auc_rejected_type": 0.70013,
+        "predicted_default_rejected_type": 0.15239,
+        "actual_default_rejected_type": 0.15947,
+        "approval_rate": 0.90976,
+        "profit": 2873219318.28,
+        "underestimate_pts": 0.70882,
+        "profit_gap_closed_pct": 69.21823
+      }
+    ]
+  }
+}
